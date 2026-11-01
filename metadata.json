@@ -1,0 +1,8 @@
+{
+  "name": "SPORT STORE – Cửa Hàng Thể Thao Trực Tuyến (PHP & MySQL)",
+  "description": "Website thương mại điện tử chuyên đồ thể thao với mã nguồn PHP thuần, MySQL PDO, đầy đủ trang người dùng và quản trị Admin kèm file database.sql chuẩn XAMPP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

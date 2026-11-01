@@ -1,0 +1,135 @@
+/* SPORT STORE - Custom Styling */
+:root {
+    --sport-red: #dc2626;
+    --sport-dark: #111827;
+    --sport-secondary-dark: #1f2937;
+    --sport-orange: #ea580c;
+}
+
+body {
+    font-family: 'Plus+Jakarta+Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1f2937;
+    background-color: #f8fafc;
+}
+
+.sport-logo-text {
+    font-family: 'Teko', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1;
+}
+
+.bg-secondary-dark {
+    background-color: #1f2937 !important;
+}
+
+.hover-light:hover {
+    color: #ffffff !important;
+}
+
+/* Card sản phẩm thể thao */
+.product-card {
+    transition: all 0.25s ease-in-out;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    border-color: #cbd5e1;
+}
+
+.product-card .product-thumb-container {
+    position: relative;
+    padding-top: 100%; /* Khung vuông 1:1 */
+    overflow: hidden;
+    background-color: #f1f5f9;
+}
+
+.product-card .product-thumb-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-thumb-container img {
+    transform: scale(1.06);
+}
+
+.badge-sale {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #dc2626;
+    color: white;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    z-index: 2;
+}
+
+.btn-wishlist {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: white;
+    border-radius: 50%;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    z-index: 2;
+    transition: all 0.2s;
+}
+
+.btn-wishlist:hover {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* Banner Slider */
+.banner-carousel .carousel-item {
+    height: 420px;
+    background-color: #000;
+}
+
+.banner-carousel .carousel-item img {
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.75;
+}
+
+.banner-caption-box {
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+    padding: 24px;
+    border-left: 4px solid #dc2626;
+    max-width: 600px;
+}
+
+/* Chi tiết sản phẩm */
+.variant-btn {
+    border: 2px solid #e2e8f0;
+    background: #fff;
+    padding: 6px 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.variant-btn.active, .variant-btn:hover {
+    border-color: #dc2626;
+    background-color: #fef2f2;
+    color: #dc2626;
+}
