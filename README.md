@@ -137,9 +137,9 @@ Mã nguồn PHP thuần nằm hoàn toàn trong thư mục: `/sport-store`.
 
 ---
 
-## ⚡ 5. HƯỚNG DẪN CHẠY PHIÊN BẢN REACT SPA TRÊN AI STUDIO / VITE
+## ⚡ 5. HƯỚNG DẪN CHẠY PHIÊN BẢN REACT SPA TRÊN  VITE
 
-Dự án đồng thời tích hợp phiên bản ứng dụng React SPA hiện đại (Vite + TypeScript + Tailwind CSS) để xem trước trực tiếp trên trình duyệt AI Studio.
+Dự án đồng thời tích hợp phiên bản ứng dụng React SPA hiện đại (Vite + TypeScript + Tailwind CSS) để xem trước trực tiếp trên trình duyệt 
 
 - **Cài đặt thư viện:**
   ```bash
